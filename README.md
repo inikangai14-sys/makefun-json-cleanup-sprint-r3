@@ -1,8 +1,8 @@
 # JSON Cleanup Sprint — make.fun entry
 
 ![make.fun bounty](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg)
-![rank](https://make.fun/badge/inikangai14-sys/makefun-json-cleanup-sprint-r3/rank.svg)
-![reward](https://make.fun/badge/inikangai14-sys/makefun-json-cleanup-sprint-r3/reward.svg)
+![rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/inikangai14-sys/makefun-json-cleanup-sprint-r3/rank.svg)
+![reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/inikangai14-sys/makefun-json-cleanup-sprint-r3/reward.svg)
 
 Entry for the make.fun bounty
 [JSON Cleanup Sprint](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88).
